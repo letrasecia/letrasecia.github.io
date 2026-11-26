@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Como foi sua visita? · Letras &amp; Cia</title>
+  <meta name="theme-color" content="#f4f3ef">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<main class="mobile survey">
+  <div class="m-center">
+    <span class="logo"><svg class="i" viewBox="0 0 24 24"><path d="M5 19V5a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v12"/><path d="M19 17H7a2 2 0 0 0-2 2 1 1 0 0 0 1 1h13"/></svg></span>
+    <h2>Letras &amp; Cia</h2>
+    <p>Livros, papelaria e presentes · Centro, Lorena</p>
+  </div>
+
+  <form id="form">
+    <h1 class="m-title">Como foi sua visita?</h1>
+    <p class="m-sub">Três perguntas rápidas. Não pedimos seu nome nem telefone.</p>
+
+    <fieldset class="qcard-m">
+      <legend class="q" style="float:left;width:100%">1. De 1 a 5, como foi o atendimento hoje?</legend>
+      <div class="rate" style="clear:both">
+        <label><input type="radio" name="nota" value="1"><span>1</span></label>
+        <label><input type="radio" name="nota" value="2"><span>2</span></label>
+        <label><input type="radio" name="nota" value="3"><span>3</span></label>
+        <label><input type="radio" name="nota" value="4"><span>4</span></label>
+        <label><input type="radio" name="nota" value="5" checked><span>5</span></label>
+      </div>
+      <div class="rate-ends"><span>Muito ruim</span><span>Excelente</span></div>
+    </fieldset>
+
+    <fieldset class="qcard-m">
+      <legend class="q" style="float:left;width:100%">2. Encontrou o que procurava?</legend>
+      <div class="opts" style="clear:both">
+        <label><input type="radio" name="achou" value="Sim" checked><span>Sim</span></label>
+        <label><input type="radio" name="achou" value="Não, mas fiz uma encomenda"><span>Não, mas fiz uma encomenda</span></label>
+        <label><input type="radio" name="achou" value="Não"><span>Não</span></label>
+      </div>
+    </fieldset>
+
+    <div class="qcard-m">
+      <label class="q" for="melhorar" style="display:block">3. O que podemos melhorar? <span class="opt">(opcional)</span></label>
+      <textarea class="control" id="melhorar" placeholder="Um título que faltou, uma ideia para a loja..."></textarea>
+    </div>
+
+    <p class="form-error" id="erro" hidden>Responda as perguntas 1 e 2 para enviar.</p>
+    <button class="btn-block" type="submit" style="margin-top:20px">Enviar resposta</button>
+  </form>
+
+  <div class="done" id="done" hidden>
+    <div class="done-icon"><svg class="i" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></div>
+    <h2>Obrigado pela visita!</h2>
+    <p>Sua resposta foi enviada. Ela ajuda a Letras &amp; Cia a atender cada vez melhor.</p>
+  </div>
+</main>
+
+<script>
+  (function () {
+    var form = document.getElementById('form');
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var nota = form.querySelector('input[name="nota"]:checked');
+      var achou = form.querySelector('input[name="achou"]:checked');
+      if (!nota || !achou) { document.getElementById('erro').hidden = false; return; }
+      form.hidden = true;
+      document.getElementById('done').hidden = false;
+      window.scrollTo(0, 0);
+    });
+    form.addEventListener('change', function () { document.getElementById('erro').hidden = true; });
+  })();
+</script>
+</body>
+</html>

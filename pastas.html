@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pastas e permissões · Letras &amp; Cia – Gestão</title>
+  <meta name="theme-color" content="#0e5a4b">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<main class="wrap page">
+  <a class="back" href="index.html">← Início</a>
+
+  <div class="page-head">
+    <div>
+      <h1 class="page-title">Pastas e permissões</h1>
+      <p class="page-sub">A mesma estrutura nas duas versões. O que muda é onde ficam as pastas restritas.</p>
+    </div>
+    <div class="seg" role="group" aria-label="Versão da plataforma">
+      <button type="button" data-v="gd" aria-pressed="true">Google Drive · recomendada</button>
+      <button type="button" data-v="sp" aria-pressed="false">SharePoint (Microsoft 365)</button>
+    </div>
+  </div>
+
+  <div class="info">
+    <svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 16.5v-5"/><path d="M12 8h.01"/></svg>
+    <p data-gd="No Google Drive, quem tem acesso a uma pasta vê tudo o que está dentro dela. Por isso 03 Pessoas, 05 Finanças e 99 Backup ficam &lt;strong&gt;fora&lt;/strong&gt; da pasta compartilhada com a equipe. Todas pertencem à conta da loja (ex.: gestao.letrasecia@gmail.com)."
+       data-sp="No SharePoint, cada pasta pode ter permissões próprias. Por isso 03 Pessoas, 05 Finanças e 99 Backup ficam &lt;strong&gt;dentro&lt;/strong&gt; do site da equipe, mas com acesso só da gestão (herança de permissões interrompida). Todas pertencem ao Microsoft 365 da loja.">No Google Drive, quem tem acesso a uma pasta vê tudo o que está dentro dela. Por isso 03 Pessoas, 05 Finanças e 99 Backup ficam <strong>fora</strong> da pasta compartilhada com a equipe. Todas pertencem à conta da loja (ex.: gestao.letrasecia@gmail.com).</p>
+  </div>
+
+  <div class="folders">
+    <section class="fcard" aria-labelledby="t-shared">
+      <div class="fhead">
+        <h2 id="t-shared"><svg class="i" viewBox="0 0 24 24"><path d="M3 7.5A2.5 2.5 0 0 1 5.5 5h3.6l2 2.2h7.4A2.5 2.5 0 0 1 21 9.7v7.8a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 17.5z"/></svg><span data-gd="Letras &amp;amp; Cia – Gestão" data-sp="Site Letras &amp;amp; Cia – Gestão">Letras &amp; Cia – Gestão</span></h2>
+        <div class="pills">
+          <span class="pill soft" data-gd="Atendente · Editor" data-sp="Atendente · Membro">Atendente · Editor</span>
+          <span class="pill gray" data-gd="Temporários · Leitor" data-sp="Temporários · Visitante">Temporários · Leitor</span>
+        </div>
+      </div>
+      <p class="fsub" data-gd="Pasta compartilhada com a equipe · marcada com estrela no celular" data-sp="Site compartilhado com a equipe · fixado no app do SharePoint no celular">Pasta compartilhada com a equipe · marcada com estrela no celular</p>
+
+      <div class="fgrid">
+        <div class="folder">
+          <h3>01 Equipe</h3>
+          <ul>
+            <li>Manual de atendimento</li>
+            <li>Roteiro de integração</li>
+            <li>Descrição de cargos – Atendente I e II</li>
+            <li>Roteiro de entrevista</li>
+            <li>Missão, visão e valores</li>
+            <li>Vídeos curtos (até 3 min)</li>
+          </ul>
+        </div>
+        <div class="folder">
+          <h3>02 Rotinas</h3>
+          <ul>
+            <li>Checklist de abertura (respostas)</li>
+            <li>Checklist de fechamento (respostas)</li>
+            <li>Satisfação do cliente (respostas)</li>
+            <li>Registro de encomendas</li>
+          </ul>
+          <p class="note">Respostas chegam pelos formulários</p>
+        </div>
+        <div class="folder">
+          <h3>04 Vendas e estoque</h3>
+          <ul>
+            <li>2026-10 Vendas por categoria</li>
+            <li>2026-10 Estoque</li>
+            <li>2026-10 Fluxo de caixa</li>
+            <li>Títulos sem venda há mais de 180 dias</li>
+          </ul>
+          <p class="note">Exportados do sistema de livros todo dia 1º</p>
+        </div>
+        <div class="folder">
+          <h3>06 Plano de ação</h3>
+          <ul>
+            <li>Plano de ação (11 ações)</li>
+          </ul>
+          <p class="note">Situação em menu suspenso</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="fcard" aria-labelledby="t-restricted">
+      <div class="fhead">
+        <h2 id="t-restricted"><svg class="i" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7.5a4 4 0 0 1 8 0V11"/></svg><span data-gd="Pastas separadas · só a gestão" data-sp="Pastas restritas · só a gestão">Pastas separadas · só a gestão</span></h2>
+      </div>
+      <p class="fsub" data-gd="Não compartilhadas com a equipe" data-sp="Dentro do site, com permissão exclusiva da gestão">Não compartilhadas com a equipe</p>
+
+      <div class="fstack">
+        <div class="folder">
+          <h3 data-gd="Letras &amp;amp; Cia – 03 Pessoas (restrito)" data-sp="03 Pessoas (restrito)">Letras &amp; Cia – 03 Pessoas (restrito)</h3>
+          <ul>
+            <li>Pessoas (admissões e saídas)</li>
+            <li>Treinamentos</li>
+            <li>Feedbacks e avaliações</li>
+            <li>Pesquisa de clima (respostas)</li>
+          </ul>
+        </div>
+        <div class="folder">
+          <h3 data-gd="Letras &amp;amp; Cia – 05 Finanças (restrito)" data-sp="05 Finanças (restrito)">Letras &amp; Cia – 05 Finanças (restrito)</h3>
+          <span class="pill gray" data-gd="Contador · Leitor (opcional)" data-sp="Contador · Visitante (opcional)">Contador · Leitor (opcional)</span>
+          <ul>
+            <li>Planilha financeira Letras &amp; Cia (9 abas)</li>
+            <li>Fechamento de caixa (respostas)</li>
+          </ul>
+        </div>
+        <div class="folder">
+          <h3 data-gd="Letras &amp;amp; Cia – 99 Backup (restrito)" data-sp="99 Backup (restrito)">Letras &amp; Cia – 99 Backup (restrito)</h3>
+          <ul>
+            <li>2026-10 cópia de 03 e 05</li>
+          </ul>
+          <p class="note">Outra cópia mensal vai para HD externo com senha</p>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<script>
+  // Alterna entre a versão Google Drive e SharePoint
+  (function () {
+    var buttons = document.querySelectorAll('.seg button');
+    function show(v) {
+      buttons.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.v === v ? 'true' : 'false'); });
+      document.querySelectorAll('[data-gd]').forEach(function (el) { el.innerHTML = el.getAttribute('data-' + v); });
+      try { localStorage.setItem('lc_versao', v); } catch (e) {}
+    }
+    buttons.forEach(function (b) { b.addEventListener('click', function () { show(b.dataset.v); }); });
+    var saved = null;
+    try { saved = localStorage.getItem('lc_versao'); } catch (e) {}
+    if (saved === 'sp') show('sp');
+  })();
+</script>
+</body>
+</html>

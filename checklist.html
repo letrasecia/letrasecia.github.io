@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checklists · Letras &amp; Cia</title>
+  <meta name="theme-color" content="#f4f3ef">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<main class="mobile">
+  <div class="m-brand">
+    <span class="logo"><svg class="i" viewBox="0 0 24 24"><path d="M5 19V5a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v12"/><path d="M19 17H7a2 2 0 0 0-2 2 1 1 0 0 0 1 1h13"/></svg></span>
+    Letras &amp; Cia · 02 Rotinas
+  </div>
+
+  <div id="formArea">
+    <div class="tabs" role="tablist" aria-label="Tipo de checklist">
+      <button type="button" role="tab" id="tab-abertura" data-t="abertura" aria-selected="true">Abertura</button>
+      <button type="button" role="tab" id="tab-fechamento" data-t="fechamento" aria-selected="false">Fechamento</button>
+    </div>
+
+    <form id="form" novalidate>
+      <h1 class="m-title" id="titulo" style="margin-top:17px">Checklist de abertura</h1>
+      <p class="m-sub">Leva cerca de 5 minutos. A data e a hora ficam registradas no envio.</p>
+
+      <div class="field" style="margin-top:18px">
+        <label for="quem" id="quemLabel">Quem está abrindo a loja?</label>
+        <select class="control" id="quem" style="height:48px">
+          <option selected>Atendente</option>
+          <option>Proprietária</option>
+          <option>Temporário</option>
+        </select>
+      </div>
+
+      <div class="items-head"><b>Itens</b><span id="cont">3 de 6</span></div>
+      <div class="m-track" aria-hidden="true"><span id="barra" style="width:50%"></span></div>
+
+      <ul class="checks" id="lista-abertura" data-list="abertura">
+        <li><label class="check"><input type="checkbox" checked><span>Conferir o troco inicial do caixa.</span></label></li>
+        <li><label class="check"><input type="checkbox" checked><span>Ligar computador, sistema de livros e maquininhas.</span></label></li>
+        <li><label class="check"><input type="checkbox" checked><span>Ver encomendas e mensagens do WhatsApp e do Instagram.</span></label></li>
+        <li><label class="check"><input type="checkbox"><span>Arrumar a vitrine e as mesas de destaque.</span></label></li>
+        <li><label class="check"><input type="checkbox"><span>Limpar o balcão e a entrada.</span></label></li>
+        <li><label class="check"><input type="checkbox"><span>Ler os recados da semana no mural.</span></label></li>
+      </ul>
+
+      <ul class="checks" id="lista-fechamento" data-list="fechamento" hidden>
+        <li><label class="check"><input type="checkbox"><span>Contar o dinheiro e preencher o fechamento de caixa.</span></label></li>
+        <li><label class="check"><input type="checkbox"><span>Anotar as encomendas do dia no registro de encomendas.</span></label></li>
+        <li><label class="check"><input type="checkbox"><span>Responder as mensagens do WhatsApp e do Instagram.</span></label></li>
+        <li><label class="check"><input type="checkbox"><span>Guardar os livros e produtos fora do lugar.</span></label></li>
+        <li><label class="check"><input type="checkbox"><span>Desligar computador, sistema de livros e maquininhas.</span></label></li>
+        <li><label class="check"><input type="checkbox"><span>Apagar as luzes e trancar a porta.</span></label></li>
+      </ul>
+
+      <div class="field" style="margin-top:18px">
+        <label for="obs">Algo fora do normal? <span class="opt">(opcional)</span></label>
+        <textarea class="control" id="obs" placeholder="Ex.: maquininha sem sinal, encomenda atrasada"></textarea>
+      </div>
+
+      <button class="btn-block" type="submit" id="enviar">Enviar checklist</button>
+    </form>
+  </div>
+
+  <div class="done" id="done" hidden>
+    <div class="done-icon"><svg class="i" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></div>
+    <h2 id="doneTitle">Checklist enviado</h2>
+    <p id="doneTxt"></p>
+    <button class="btn-block" type="button" id="novo">Preencher outro</button>
+  </div>
+</main>
+
+<script src="assets/js/checklist.js"></script>
+</body>
+</html>

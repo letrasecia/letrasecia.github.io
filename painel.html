@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Painel gerencial · Letras &amp; Cia – Gestão</title>
+  <meta name="theme-color" content="#0e5a4b">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<main class="wrap page">
+  <a class="back" href="index.html">← Início</a>
+
+  <div class="page-head">
+    <div>
+      <h1 class="page-title">Painel gerencial</h1>
+      <p class="page-sub">Aba Painel da Planilha financeira · pasta 05 Finanças, só a gestão. Aberto uma vez por mês, depois de fechar a DRE.</p>
+    </div>
+    <div class="month">
+      <label for="mes">Mês</label>
+      <select class="select" id="mes">
+        <option selected>Outubro/2026</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="summary">
+    <span><b>603</b> vendas no mês</span>
+    <span>Ticket médio <b>R$ 74,00</b> (meta R$ 78)</span>
+    <span>Pagamentos a fornecedores <b>R$ 15.940</b></span>
+    <span class="src">Fonte: relatório de fluxo de caixa do sistema, out/2026</span>
+  </div>
+
+  <div class="kpis">
+    <article class="kpi">
+      <div class="kpi-head"><h2 class="kpi-label">Faturamento do mês</h2><span class="pill amber"><i class="mk tri"></i>Atenção</span></div>
+      <p class="kpi-value">R$ 44.623</p>
+      <div class="bar"><span class="amber" style="width:91%"></span></div>
+      <p class="kpi-desc">91% da meta de R$ 49.086 (+10% em 12 meses)</p>
+    </article>
+    <article class="kpi">
+      <div class="kpi-head"><h2 class="kpi-label">Margem de segurança</h2><span class="pill green"><i class="mk dot"></i>No alvo</span></div>
+      <p class="kpi-value">16,6%</p>
+      <div class="bar"><span class="green" style="width:60.4%"></span></div>
+      <p class="kpi-desc">R$ 7.395 acima do ponto de equilíbrio (R$ 37.228) · meta 27,5%</p>
+    </article>
+    <article class="kpi">
+      <div class="kpi-head"><h2 class="kpi-label">Saldo de caixa</h2><span class="pill red"><i class="mk sq"></i>Crítico</span></div>
+      <p class="kpi-value">R$ 5.000</p>
+      <div class="bar"><span class="red" style="width:39%"></span></div>
+      <p class="kpi-desc">39% da reserva-alvo de R$ 12.680 (um mês de despesas fixas) · estimado</p>
+    </article>
+    <article class="kpi">
+      <div class="kpi-head"><h2 class="kpi-label">Lucro líquido</h2><span class="pill gray"><i class="mk dash"></i>Acompanhar</span></div>
+      <p class="kpi-value">R$ 2.602</p>
+      <div class="bar"><span class="primary" style="width:52.6%"></span></div>
+      <p class="kpi-desc">5,8% da receita · meta R$ 4.947 (10,1%)</p>
+    </article>
+
+    <article class="kpi">
+      <div class="kpi-head"><h2 class="kpi-label">Margem de contribuição</h2><span class="pill gray"><i class="mk dash"></i>Acompanhar</span></div>
+      <p class="kpi-value">35,2%</p>
+      <p class="kpi-desc">R$ 15.702 no mês · meta 36,7%</p>
+    </article>
+    <article class="kpi">
+      <div class="kpi-head"><h2 class="kpi-label">Estoque sem venda</h2><span class="pill amber"><i class="mk tri"></i>Atenção</span></div>
+      <p class="kpi-value">30%</p>
+      <p class="kpi-desc">R$ 31.500 parados há mais de 180 dias · meta 20%</p>
+    </article>
+    <article class="kpi">
+      <div class="kpi-head"><h2 class="kpi-label">Rotatividade (12 meses)</h2><span class="pill amber"><i class="mk tri"></i>Atenção</span></div>
+      <p class="kpi-value">50%</p>
+      <p class="kpi-desc">Uma troca de atendente a cada 2 anos · R$ 5.777 por substituição</p>
+    </article>
+    <article class="kpi">
+      <div class="kpi-head"><h2 class="kpi-label">Equipe</h2><span class="pill gray"><i class="mk dash"></i>Sem medição</span></div>
+      <p class="kpi-value">–</p>
+      <p class="kpi-desc">Treinamentos e conversa de clima começam em jan/2027 · meta 100% e nota 4</p>
+    </article>
+  </div>
+
+  <div class="charts">
+    <section class="ccard" aria-labelledby="t-fat">
+      <div class="ccard-head">
+        <h2 id="t-fat">Faturamento x ponto de equilíbrio</h2>
+        <div class="legend">
+          <span><i class="lg-dot"></i>Real</span>
+          <span><i class="lg-dash"></i>Projeção do relatório</span>
+          <span><i class="lg-dot-line"></i>Ponto de equilíbrio</span>
+        </div>
+      </div>
+
+      <div class="chart-scroll">
+        <svg viewBox="0 0 708 276" role="img" aria-label="Gráfico: faturamento real de outubro/2026 de R$ 44,6 mil e projeção até maio/2027, comparados ao ponto de equilíbrio de R$ 37,2 mil. Abril fica abaixo do equilíbrio." font-family="Inter, system-ui, sans-serif">
+          <g stroke="#ecebe6" stroke-width="1">
+            <line x1="71" x2="690" y1="12" y2="12"/>
+            <line x1="71" x2="690" y1="66.3" y2="66.3"/>
+            <line x1="71" x2="690" y1="120.6" y2="120.6"/>
+            <line x1="71" x2="690" y1="174.9" y2="174.9"/>
+            <line x1="71" x2="690" y1="229.2" y2="229.2"/>
+          </g>
+          <g fill="#57605b" font-size="12" text-anchor="end" dominant-baseline="middle">
+            <text x="61" y="12">70 mil</text>
+            <text x="61" y="66.3">60 mil</text>
+            <text x="61" y="120.6">50 mil</text>
+            <text x="61" y="174.9">40 mil</text>
+            <text x="61" y="229.2">30 mil</text>
+          </g>
+
+          <!-- ponto de equilíbrio -->
+          <line x1="71" x2="690" y1="190.1" y2="190.1" stroke="#b4570f" stroke-width="2" stroke-dasharray="0.1 4.2" stroke-linecap="round"/>
+          <text x="79" y="180" font-size="12" font-weight="600" fill="#8a4a10">Equilíbrio R$ 37,2 mil</text>
+
+          <!-- projeção do relatório -->
+          <polyline points="248.6,77.2 335.4,101.6 422.2,40.8 509,161.9 595.8,198.2 682.6,161.9" fill="none" stroke="#0e5a4b" stroke-width="2.4" stroke-dasharray="6 5"/>
+          <g fill="#fff" stroke="#0e5a4b" stroke-width="2">
+            <circle cx="248.6" cy="77.2" r="4.6"/>
+            <circle cx="335.4" cy="101.6" r="4.6"/>
+            <circle cx="422.2" cy="40.8" r="4.6"/>
+            <circle cx="509" cy="161.9" r="4.6"/>
+            <circle cx="595.8" cy="198.2" r="4.6"/>
+            <circle cx="682.6" cy="161.9" r="4.6"/>
+          </g>
+
+          <!-- real -->
+          <circle cx="75" cy="150" r="5" fill="#0e5a4b"/>
+
+          <g font-size="12" font-weight="600" fill="#1b1f1d">
+            <text x="62" y="138">R$ 44,6 mil</text>
+            <text x="248.6" y="64" text-anchor="middle">R$ 58,0 mil</text>
+            <text x="422.2" y="28" text-anchor="middle">R$ 64,7 mil</text>
+          </g>
+          <text x="595.8" y="219" text-anchor="middle" font-size="12" font-weight="600" fill="#a3261b">Abril abaixo do equilíbrio</text>
+
+          <g fill="#57605b" font-size="12" text-anchor="middle">
+            <text x="75" y="253">out/26</text>
+            <text x="161.8" y="253">nov/26</text>
+            <text x="248.6" y="253">dez/26</text>
+            <text x="335.4" y="253">jan/27</text>
+            <text x="422.2" y="253">fev/27</text>
+            <text x="509" y="253">mar/27</text>
+            <text x="595.8" y="253">abr/27</text>
+            <text x="682.6" y="253">mai/27</text>
+            <text x="161.8" y="270" font-size="11">em andamento</text>
+          </g>
+        </svg>
+      </div>
+      <p class="chart-note">Projeção: outubro vezes o índice sazonal de cada mês (relatório, seção 6.6). Com o uso da plataforma, a linha real passa a ser preenchida mês a mês.</p>
+    </section>
+
+    <section class="ccard" aria-labelledby="t-cat">
+      <h2 id="t-cat">Margem por categoria</h2>
+      <p class="csub">Margem de contribuição de outubro · total da loja 35,2%</p>
+      <ul class="cats">
+        <li>
+          <div class="cat-row"><span>Papelaria</span><span>41,1%</span></div>
+          <div class="cat-bar"><span style="width:82.2%"></span></div>
+          <p class="cat-sub">R$ 3.667 · 23% da margem da loja</p>
+        </li>
+        <li>
+          <div class="cat-row"><span>Presentes e produtos culturais</span><span>36,1%</span></div>
+          <div class="cat-bar"><span style="width:72.2%"></span></div>
+          <p class="cat-sub">R$ 8.052 · 51% da margem da loja</p>
+        </li>
+        <li>
+          <div class="cat-row"><span>Livros</span><span>31,1%</span></div>
+          <div class="cat-bar"><span style="width:62.2%"></span></div>
+          <p class="cat-sub">R$ 3.468 · 22% da margem da loja</p>
+        </li>
+        <li>
+          <div class="cat-row"><span>Didáticos</span><span>23,1%</span></div>
+          <div class="cat-bar"><span style="width:46.2%"></span></div>
+          <p class="cat-sub">R$ 515 · 3% da margem da loja</p>
+        </li>
+      </ul>
+      <p class="cats-foot">Escala das barras: 0% a 50%</p>
+    </section>
+  </div>
+
+  <section class="legend-card" aria-labelledby="t-cores">
+    <div class="legend-row">
+      <h2 id="t-cores">Como ler as cores</h2>
+      <span class="pill green"><i class="mk dot"></i>No alvo (verde)</span>
+      <span class="pill amber"><i class="mk tri"></i>Atenção (amarelo)</span>
+      <span class="pill red"><i class="mk sq"></i>Crítico (vermelho)</span>
+    </div>
+    <p>Faixas de cada bloco: Manual Técnico, seção 9.1. Aluguel, demais despesas, estoque e saldo de caixa são estimativas do grupo até a loja lançar os valores reais.</p>
+  </section>
+</main>
+</body>
+</html>
