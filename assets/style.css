@@ -571,3 +571,7 @@ fieldset.qcard-m { min-width: 0; margin-left: 0; margin-right: 0; }
   .quick { grid-template-columns: minmax(0, 1fr); }
   .rate { gap: 7px; }
 }
+@media (max-width: 420px) {
+  .topbar .avatar { display: none; }
+  .brand { min-width: 0; }
+}
